@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="tr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Picaroon Yazılım | Maliyet & Bütçe Rehberi</title>
+    <meta name="description" content="Picaroon Yazılım Şirketi Web, Oyun ve Siber Güvenlik maliyet rehberi ve fiyat listesi.">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+    </style>
+</head>
+<body class="bg-gray-950 text-gray-100 antialiased selection:bg-indigo-500 selection:text-white">
+
+    <nav class="bg-gray-950/80 backdrop-blur-lg fixed w-full z-50 top-0 border-b border-gray-800/60">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-extrabold tracking-wider text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 to-cyan-400">PICAROON</a>
+            <a href="https://wa.me/905432556547" target="_blank" class="bg-green-600 hover:bg-green-500 text-white font-semibold px-4 py-2 rounded-xl text-xs md:text-sm flex items-center gap-2 transition-all shadow-lg shadow-green-600/20">
+                💬 Hızlı İletişim
+            </a>
+        </div>
+    </nav>
+
+    <header class="relative pt-32 pb-20 text-center px-6 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-gray-900 via-gray-950 to-black">
+        <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[300px] h-[300px] bg-indigo-500/10 blur-[100px] rounded-full pointer-events-none"></div>
+        <div class="relative z-10 max-w-3xl mx-auto">
+            <span class="inline-flex items-center gap-2 px-3 py-1 text-xs font-semibold tracking-wider text-indigo-400 uppercase bg-indigo-500/10 rounded-full border border-indigo-500/20 mb-4">
+                Picaroon Software
+            </span>
+            <h1 class="text-3xl md:text-6xl font-extrabold text-white mb-4 tracking-tight">
+                WEB & OYUN <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 to-cyan-400">MALİYET REHBERİ</span>
+            </h1>
+            <p class="text-gray-400 text-base md:text-lg max-w-xl mx-auto">
+                Sıfırdan Proje Geliştirme, Altyapı ve Siber Güvenlik Katmanları Fiyat Listesi. İncelemek istediğiniz departmana tıklayın.
+            </p>
+        </div>
+    </header>
+
+    <main class="max-w-4xl mx-auto px-6 pb-32 space-y-6">
+
+        <div class="bg-gray-900/40 rounded-2xl border border-gray-800/80 overflow-hidden transition-all duration-300">
+            <button onclick="toggleSection('web-section')" class="w-full text-left p-6 md:p-8 flex justify-between items-center hover:bg-gray-900/80 transition cursor-pointer group">
+                <div class="flex items-center gap-4">
+                    <span class="text-3xl p-3 bg-indigo-500/10 text-indigo-400 rounded-xl border border-indigo-500/20">🌐</span>
+                    <div>
+                        <h2 class="text-xl md:text-2xl font-bold text-white group-hover:text-indigo-400 transition-colors">Web Sitesi Bütçesi</h2>
+                        <p class="text-xs text-gray-500 mt-1">Temel yıllık giderler ve geliştirme türü maliyetleri</p>
+                    </div>
+                </div>
+                <span id="web-section-icon" class="text-gray-500 group-hover:text-white transition-transform text-xl">▼</span>
+            </button>
+
+            <div id="web-section" class="hidden border-t border-gray-800/60 p-6 md:p-8 bg-gray-950/40 space-y-6">
+                <div>
+                    <h3 class="text-sm font-bold tracking-widest text-indigo-400 uppercase border-b border-gray-800 pb-2 mb-3">| TEMEL YILLIK GİDERLER</h3>
+                    <div class="space-y-2 text-sm md:text-base">
+                        <div class="flex justify-between"><span class="text-gray-400">Alan Adı (Domain)</span> <span class="font-semibold text-white">350 - 500 TL</span></div>
+                        <div class="flex justify-between"><span class="text-gray-400">Hosting (Başlangıç)</span> <span class="font-semibold text-white">1.000 - 2.500 TL</span></div>
+                        <div class="flex justify-between"><span class="text-gray-400">Performanslı VDS Sunucu</span> <span class="font-semibold text-white">2.000 - 8.000 TL</span></div>
+                        <div class="flex justify-between"><span class="text-gray-400">SSL Güvenlik Sertifikası</span> <span class="font-semibold text-green-400">0 TL (Ücretsiz)</span></div>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-sm font-bold tracking-widest text-indigo-400 uppercase border-b border-gray-800 pb-2 mb-3">| GELİŞTİRME TÜRÜNE GÖRE</h3>
+                    <div class="space-y-2 text-sm md:text-base">
+                        <div class="flex justify-between"><span class="text-gray-400">Kendi Emeğinle Kodlama</span> <span class="font-semibold text-white">~2.000 TL</span></div>
+                        <div class="flex justify-between"><span class="text-gray-400">Hazır Abonelik (Wix vb.)</span> <span class="font-semibold text-white">6.000 - 15.000 TL</span></div>
+                        <div class="flex justify-between"><span class="text-gray-400">Kurumsal Tanıtım Sitesi</span> <span class="font-semibold text-indigo-300">10.000 - 25.000 TL</span></div>
+                        <div class="flex justify-between"><span class="text-gray-400">E-Ticaret Platformu</span> <span class="font-semibold text-indigo-300">20.000 - 50.000 TL</span></div>
+                        <div class="flex justify-between"><span class="text-gray-400">Özel Yazılım Projeleri</span> <span class="font-semibold text-indigo-400">70.000 TL+</span></div>
+                    </div>
+                </div>
+                <a href="https://wa.me/905432556547?text=Merhaba%20Picaroon%20Yaz%C4%B1l%C4%B1m%2C%20Web%20Sitesi%20b%C3%BCt%C3%A7eleri%20ve%20kurulumu%20hakk%C4%B1nda%20detayl%C4%B1%20bilgi%20almak%20istiyorum." target="_blank" class="w-full bg-green-600 hover:bg-green-500 text-white font-bold py-3 px-4 rounded-xl flex items-center justify-center gap-2 transition shadow-lg shadow-green-600/10">
+                    💬 WhatsApp ile Web Projesi İçin Fiyat Al
+                </a>
+            </div>
+        </div>
+
+        <div class="bg-gray-900/40 rounded-2xl border border-gray-800/80 overflow-hidden transition-all duration-300">
+            <button onclick="toggleSection('game-section')" class="w-full text-left p-6 md:p-8 flex justify-between items-center hover:bg-gray-900/80 transition cursor-pointer group">
+                <div class="flex items-center gap-4">
+                    <span class="text-3xl p-3 bg-cyan-500/10 text-cyan-400 rounded-xl border border-cyan-500/20">🎮</span>
+                    <div>
+                        <h2 class="text-xl md:text-2xl font-bold text-white group-hover:text-cyan-400 transition-colors">Oyun Geliştirme Bütçesi</h2>
+                        <p class="text-xs text-gray-500 mt-1">Mağaza giriş ücretleri ve oyun çapına göre bütçeler</p>
+                    </div>
+                </div>
+                <span id="game-section-icon" class="text-gray-500 group-hover:text-white transition-transform text-xl">▼</span>
+            </button>
+
+            <div id="game-section" class="hidden border-t border-gray-800/60 p-6 md:p-8 bg-gray-950/40 space-y-6">
+                <div>
+                    <h3 class="text-sm font-bold tracking-widest text-cyan-400 uppercase border-b border-gray-800 pb-2 mb-3">| MAĞAZA GİRİŞ ÜCRETLERİ</h3>
+                    <div class="space-y-2 text-sm md:text-base">
+                        <div class="flex justify-between"><span class="text-gray-400">Google Play (Android)</span> <span class="font-semibold text-white">850 TL (Tek Sefer)</span></div>
+                        <div class="flex justify-between"><span class="text-gray-400">Apple App Store (iOS)</span> <span class="font-semibold text-white">3.400 TL (Yıllık)</span></div>
+                        <div class="flex justify-between"><span class="text-gray-400">Steam Direct (PC)</span> <span class="font-semibold text-white">3.400 TL (Oyun Başı)</span></div>
+                        <div class="flex justify-between"><span class="text-gray-400">Multiplayer Sunucu</span> <span class="font-semibold text-white">500 TL - 50.000 TL+</span></div>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-sm font-bold tracking-widest text-cyan-400 uppercase border-b border-gray-800 pb-2 mb-3">| OYUN ÇAPINA GÖRE</h3>
+                    <div class="space-y-2 text-sm md:text-base">
+                        <div class="flex justify-between"><span class="text-gray-400">Indie (Kendi Emeğin)</span> <span class="font-semibold text-white">1.000 - 5.000 TL</span></div>
+                        <div class="flex justify-between"><span class="text-gray-400">2D Hyper-Casual Mobil</span> <span class="font-semibold text-cyan-300">15.000 - 40.000 TL</span></div>
+                        <div class="flex justify-between"><span class="text-gray-400">Gelişmiş 2D/3D Mobil</span> <span class="font-semibold text-cyan-300">50.000 - 150.000 TL</span></div>
+                        <div class="flex justify-between"><span class="text-gray-400">PC / Konsol (Bağımsız)</span> <span class="font-semibold text-cyan-400">150.000 TL+</span></div>
+                        <div class="flex justify-between"><span class="text-gray-400">Online / Multiplayer</span> <span class="font-semibold text-cyan-400">300.000 TL+</span></div>
+                    </div>
+                </div>
+                <a href="https://wa.me/905432556547?text=Merhaba%20Picaroon%20Yaz%C4%B1l%C4%B1m%2C%20Oyun%20geli%C5%9Ftirme%20projemiz%20i%C3%A7in%20b%C3%BCt%C3%A7e%20ve%20detaylar%20hakk%C4%B1nda%20g%C3%B6r%C3%BC%C5%9Fmek%20istiyorum." target="_blank" class="w-full bg-green-600 hover:bg-green-500 text-white font-bold py-3 px-4 rounded-xl flex items-center justify-center gap-2 transition shadow-lg shadow-green-600/10">
+                    💬 WhatsApp ile Oyun Projesi İçin Fiyat Al
+                </a>
+            </div>
+        </div>
+
+        <div class="bg-gray-900/40 rounded-2xl border border-gray-800/80 overflow-hidden transition-all duration-300">
+            <button onclick="toggleSection('security-section')" class="w-full text-left p-6 md:p-8 flex justify-between items-center hover:bg-gray-900/80 transition cursor-pointer group">
+                <div class="flex items-center gap-4">
+                    <span class="text-3xl p-3 bg-red-500/10 text-red-400 rounded-xl border border-red-500/20">🛡️</span>
+                    <div>
+                        <h2 class="text-xl md:text-2xl font-bold text-white group-hover:text-red-400 transition-colors">Siber Güvenlik & Koruma</h2>
+                        <p class="text-xs text-gray-500 mt-1">Hile koruma, DDoS engelleme ve altyapı güvenliği</p>
+                    </div>
+                </div>
+                <span id="security-section-icon" class="text-gray-500 group-hover:text-white transition-transform text-xl">▼</span>
+            </button>
+
+            <div id="security-section" class="hidden border-t border-gray-800/60 p-6 md:p-8 bg-gray-950/40 space-y-6">
+                <div>
+                    <h3 class="text-sm font-bold tracking-widest text-red-400 uppercase border-b border-gray-800 pb-2 mb-3">| GÜVENLİK KATMANLARI</h3>
+                    <div class="grid md:grid-cols-2 gap-4 text-sm md:text-base">
+                        <div class="flex justify-between border-b border-gray-900 pb-2"><span class="text-gray-400">Anti-Cheat (Hile Koruması)</span> <span class="font-semibold text-white">0 TL - 2.000 TL+ /Ay</span></div>
+                        <div class="flex justify-between border-b border-gray-900 pb-2"><span class="text-gray-400">Sunucu Doğrulaması</span> <span class="font-semibold text-green-400">0 TL (Mimari)</span></div>
+                        <div class="flex justify-between border-b border-gray-900 pb-2"><span class="text-gray-400">Kod Karıştırma (Obfuscation)</span> <span class="font-semibold text-white">0 TL - 500 TL /Proje</span></div>
+                        <div class="flex justify-between border-b border-gray-900 pb-2"><span class="text-gray-400">Veritabanı Güvenliği</span> <span class="font-semibold text-green-400">0 TL (Başlangıç)</span></div>
+                        <div class="flex justify-between border-b border-gray-900 pb-2"><span class="text-gray-400">DDoS Saldırı Koruması</span> <span class="font-semibold text-white">300 - 6.000 TL /Ay</span></div>
+                        <div class="flex justify-between border-b border-gray-900 pb-2"><span class="text-gray-400">Veri Trafik Filtrelemesi</span> <span class="font-semibold text-red-400">Kullanıma Göre</span></div>
+                    </div>
+                </div>
+
+                <div class="bg-red-500/10 border border-red-500/20 p-4 rounded-xl text-xs md:text-sm text-red-300 leading-relaxed">
+                    💡 <strong>ALTIN KURAL:</strong> Güvenlik sistemleri doğrudan yeni bir para kazandırmaz; kazandığınız paranın, kullanıcı verilerinin ve harcadığınız emeğin <strong>çalınmasını engeller!</strong>
+                </div>
+
+                <a href="https://wa.me/905432556547?text=Merhaba%20Picaroon%20Yaz%C4%B1l%C4%B1m%2C%20Sistemlerimizin%20veya%20projemizin%20siber%20g%C3%BCvenlik%20altyap%C4%B1s%C4%B1%20i%C3%A7in%20g%C3%B6r%C3%BC%C5%9Fmek%20istiyoruz." target="_blank" class="w-full bg-green-600 hover:bg-green-500 text-white font-bold py-3 px-4 rounded-xl flex items-center justify-center gap-2 transition shadow-lg shadow-green-600/10">
+                    💬 WhatsApp ile Güvenlik Çözümleri İçin Fiyat Al
+                </a>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="bg-black text-center py-8 text-xs text-gray-600 border-t border-gray-900">
+        <p>&copy; 2026 Picaroon Yazılım Şirketi. Tüm hakları saklıdır.</p>
+    </footer>
+
+    <script>
+        function toggleSection(id) {
+            const section = document.getElementById(id);
+            const icon = document.getElementById(id + '-icon');
+            
+            if (section.classList.contains('hidden')) {
+                section.classList.remove('hidden');
+                icon.style.transform = 'rotate(180deg)';
+            } else {
+                section.classList.add('hidden');
+                icon.style.transform = 'rotate(0deg)';
+            }
+        }
+    </script>
+</body>
+</html>
+
